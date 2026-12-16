@@ -2,7 +2,10 @@
 
 > **End-to-End Data Analytics Case Study** | **7.85M+ Records** | **Python • PostgreSQL • Power BI • Figma**
 
-I analyzed **7.85 million 1-minute Bitcoin trading records** across 14 years using **Python**, **SQL (PostgreSQL)**, and **Power BI** to examine how Bitcoin grew from a few dollars to over $120,000—and how market trading behavior evolved along the way.
+I analyzed **7.85 million 1-minute Bitcoin trading records** across 14 years using **Python**, **SQL (PostgreSQL)**, and **Power BI** to examine how Bitcoin grew from a few dollars to over $120,000. And how market trading behavior evolved along the way.
+---
+
+https://github.com/user-attachments/assets/685ce6c8-175a-4724-ae47-5ca5000e0380
 
 ---
 
