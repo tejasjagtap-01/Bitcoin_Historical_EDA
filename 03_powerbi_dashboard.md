@@ -16,3 +16,7 @@ https://github.com/user-attachments/assets/4627903b-1ebb-410c-a836-5cce79bc4b20
 <img width="1593" height="790" alt="Bitcoin_PowerBI_Image_1" src="https://github.com/user-attachments/assets/80012281-0f43-4dec-a29e-e1771e67f863" />
 
 ---
+
+* **Single-Year Filter Demo (2012):** Demonstrates dynamic cross-filtering via the Market Year slicer, isolating Bitcoin's earliest year with a $16.41 high, $3.80 low, 567.95K BTC traded, and $5.76M in total dollar volume.
+
+<img width="1592" height="787" alt="Bitcoin_PowerBI_Image_2" src="https://github.com/user-attachments/assets/9975a2e5-0bea-48f4-93a5-5c21d44d4904" />
