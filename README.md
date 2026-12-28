@@ -10,6 +10,18 @@ https://github.com/user-attachments/assets/685ce6c8-175a-4724-ae47-5ca5000e0380
 
 ---
 
+## Repository Structure
+
+```text
+bitcoin-market-analytics/
+├── 01_Bitcoin_EDA.ipynb/          # Jupyter Notebook & 5 exploratory visualizations
+├── 02_Bitcoin_EDA_SQL.sql/        # PostgreSQL schema, business queries & reporting views
+├── 03_powerbi_dashboard/   # Power BI (.pbix), JSON theme, Figma SVG & dashboard preview
+└── README.md               # Project documentation & key findings
+```
+
+---
+
 ## Quick Overview
 
 1. **Why It Was Required (Business Problem):** Ingesting 7.85M+ raw 1-minute Bitcoin records caused severe memory bottlenecks, while analysts and exchange operators needed empirical clarity on why raw coin volume appeared to drop during bull markets, when intraday liquidity peaks, and how market volatility behaves across cycles.
@@ -54,14 +66,5 @@ Looking only at the number of coins traded makes the market look quiet, but look
 
 ---
 
-## Repository Structure
-
-```text
-bitcoin-market-analytics/
-├── 01_Bitcoin_EDA.ipynb/          # Jupyter Notebook & 5 exploratory visualizations
-├── 02_Bitcoin_EDA_SQL.sql/        # PostgreSQL schema, business queries & reporting views
-├── 03_powerbi_dashboard/   # Power BI (.pbix), JSON theme, Figma SVG & dashboard preview
-└── README.md               # Project documentation & key findings
-```
 
 **Note: Built in Power BI Desktop. Because public web publishing requires an organizational Power BI Service license, a full-resolution screenshot, an interactive GIF walkthrough, and the source .pbix file are included in /03_powerbi_dashboard for local exploration.**
