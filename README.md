@@ -4,6 +4,11 @@
 
 I analyzed **7.85 million 1-minute Bitcoin trading records** across 14 years using **Python**, **SQL (PostgreSQL)**, and **Power BI** to examine how Bitcoin grew from a few dollars to over $120,000. And how market trading behavior evolved along the way.
 
+
+
+
+**Note: Built in Power BI Desktop. Because public web publishing requires an organizational Power BI Service license, a full-resolution screenshot, an interactive GIF walkthrough, and the source .pbix file are included in /03_powerbi_dashboard for local exploration.**
+
 ---
 
 https://github.com/user-attachments/assets/685ce6c8-175a-4724-ae47-5ca5000e0380
@@ -66,5 +71,16 @@ Looking only at the number of coins traded makes the market look quiet, but look
 
 ---
 
+* ## 👤 Contact & Connect
 
-**Note: Built in Power BI Desktop. Because public web publishing requires an organizational Power BI Service license, a full-resolution screenshot, an interactive GIF walkthrough, and the source .pbix file are included in /03_powerbi_dashboard for local exploration.**
+This end-to-end pipeline and analytical report was developed by **Tejas Jagtap**. 
+
+I am a **Data Analytics learner** focused on bridging the gap between robust data infrastructure and executive decision-making. I specialize in designing clean ETL architectures, authoring complex server-side analytical data models, and translating tracking metrics into high-impact interactive visual stories.
+
+* **Core Competencies:** Full-Stack Data Engineering, Database Modeling (SQL/PostgreSQL), Python Automation, UI/UX Dashboard Design (Power BI).
+* **📬 Let's Connect:** www.linkedin.com/in/tejasjagtap01 
+* **GitHub:** https://github.com/tejasjagtap-01
+* Portfolio/Website:  https://www.datascienceportfol.io/tejasjagtap/projects/7
+
+## 📜 License
+This project is licensed under the MIT License - see the LICENSE file for details.
