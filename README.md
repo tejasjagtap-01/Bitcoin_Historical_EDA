@@ -7,7 +7,7 @@ I analyzed **7.85 million 1-minute Bitcoin trading records** across 14 years usi
 
 
 
-**Note: Built in Power BI Desktop. Because public web publishing requires an organizational Power BI Service license, a full-resolution screenshot, an interactive GIF walkthrough, and the source .pbix file are included in /03_powerbi_dashboard for local exploration.**
+**Note: Built in Power BI Desktop. Because public web publishing requires an organizational Power BI Service license, a full-resolution screenshot and the source .pbix file are included in /03_powerbi_dashboard for local exploration.**
 
 ---
 
